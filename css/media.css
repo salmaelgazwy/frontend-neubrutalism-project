@@ -1,0 +1,93 @@
+@media screen and (max-width:768px)
+{
+    .container{
+    display: flex;
+    background: linear-gradient(to right, #24258D, #4D188C);
+flex-direction: column;
+    
+
+}
+  .section,
+    .test{
+        width: 100%;
+    }
+
+
+
+       
+    .YourLearningJourney{
+        width: 95%;
+        padding: 15px;
+        align-items: center;
+    }
+
+    .left{
+        width: 75%;
+    }
+
+    .right{
+        width: 25%;
+        align-items: center;
+    }
+
+    .YourLearningJourney h2{
+        font-size: 18px;
+        margin-left: 10px;
+    }
+
+    .YourLearningJourney h3{
+        margin-left: 10px;
+        font-size: 14px;
+    }
+
+    .YourLearningJourney p{
+        margin-left: 10px;
+        font-size: 11px;
+    }
+
+    .circle{
+        width: 40px;
+        height: 40px;
+        margin-left: 0;
+    }
+
+    .circleicon{
+        font-size: 22px;
+        margin-top: 8px;
+        margin-left: 5px;
+    }
+
+    .grade2shape{
+        margin-right: 0;
+        padding: 5px 10px;
+    }
+
+    .line2{
+        width: 85%;
+        margin-left: 10px;
+    }
+    .Objectives,
+    .stepguide,
+    .resources,
+    .HintsTips,
+    .demo{
+        display: none;
+    }
+
+    .bar{
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .overview{
+        margin-left: 10px;
+    }
+
+    .progress{
+        margin-left: auto;
+    }
+    /* .menuicon{
+        display: block;
+    } */
+}
